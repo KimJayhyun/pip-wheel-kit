@@ -30,6 +30,7 @@ def main():
     import click
     from download import download
     from upload import upload
+    from delete import delete
 
     @click.group()
     def cli():
@@ -38,6 +39,7 @@ def main():
 
     cli.add_command(download)
     cli.add_command(upload)
+    cli.add_command(delete)
     cli()
 
 
